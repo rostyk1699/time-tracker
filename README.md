@@ -3,6 +3,8 @@ Navigate to the `backend` directory:
 ```bash
 cd backend
 npm install
+Сreate a .env file in the backend folder:
+DATABASE_URL="file:./dev.db" - inside .env
 npx prisma generate
 npx prisma db push
 npm run start:dev
